@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>House Price Prediction</title>
+</head>
+<body>
+
+<h2>House Price Prediction</h2>
+
+<form action="/predict" method="post">
+
+    <input type="text" name="CRIM" placeholder="CRIM"><br><br>
+    <input type="text" name="ZN" placeholder="ZN"><br><br>
+    <input type="text" name="INDUS" placeholder="INDUS"><br><br>
+    <input type="text" name="CHAS" placeholder="CHAS"><br><br>
+    <input type="text" name="NOX" placeholder="NOX"><br><br>
+    <input type="text" name="RM" placeholder="RM"><br><br>
+    <input type="text" name="AGE" placeholder="AGE"><br><br>
+    <input type="text" name="DIS" placeholder="DIS"><br><br>
+    <input type="text" name="RAD" placeholder="RAD"><br><br>
+    <input type="text" name="TAX" placeholder="TAX"><br><br>
+    <input type="text" name="PTRATIO" placeholder="PTRATIO"><br><br>
+    <input type="text" name="B" placeholder="B"><br><br>
+    <input type="text" name="LSTAT" placeholder="LSTAT"><br><br>
+
+    <button type="submit">Predict</button>
+</form>
+
+<br>
+<h3>{{ prediction_text }}</h3>
+
+</body>
+</html>
